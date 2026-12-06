@@ -63,5 +63,10 @@ Excel (fórmulas `IF`, `COUNTIF`, `INDEX`, validación de datos, formato condici
 - El cribado se simula con un campo de resultado: no se consultan listas reales.
 - El único umbral numérico (relación ingresos/movimientos previstos) es un supuesto del ejercicio.
 
+## Language
+
+This project is developed and documented in English to reflect the terminology commonly used in international KYC/AML and financial crime compliance environments, while making it accessible to a broader professional audience.
+
+All customer data and scenarios used in this project are fictional and intended exclusively for educational and portfolio purposes.
 ## Autor
 **Diego Hugo Ramallo Mazzella** · Economista · Máster en Finanzas · [LinkedIn](https://www.linkedin.com/in/diego-hugoramallo-mazzella-30693b124)
